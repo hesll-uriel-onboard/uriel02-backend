@@ -5,7 +5,7 @@ from priceapi.api import duys_strategy
 
 
 @get("/get_price")
-async def index() -> str:
+async def get_price() -> str:
     begin_time = datetime.now()
 
     try:
