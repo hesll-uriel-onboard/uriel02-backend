@@ -28,4 +28,4 @@ async def get_price() -> str:
     return message
 
 
-app = Litestar(route_handlers=[index])
+app = Litestar(route_handlers=[get_price])
