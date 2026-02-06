@@ -5,5 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "litestar>=2.19.0",
+    "litestar[standard]>=2.19.0",
+    "priceapi",
 ]
+
+[tool.uv.sources]
+priceapi = { path = "../priceapi" }
